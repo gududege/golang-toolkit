@@ -7,4 +7,5 @@ use (
 	./tia-tree-calls
 	./track-repository
 	./extractor
+	./hmi-alarm
 )

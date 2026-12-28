@@ -11,6 +11,7 @@ A collection of small Go utility programs, each in its own module under a shared
 | [cli-print](./cli-print/)                               | Test/debug tool that prints all CLI input: args, env, CWD, and exit code.               |
 | [dotnet-runtime-extractor](./dotnet-runtime-extractor/) | Download and extract .NET runtime from official SDK archives.                           |
 | [track-repository](./track-repository/)                 | Enrich GitHub repository metadata (stars, forks, languages) via GraphQL API.            |
+| [hmi-alarm](./hmi-alarm/)                               | Convert TIA Portal DB/UDT exports and alarm-definition workbooks into WinCC alarm tables. |
 
 ## Project structure
 
