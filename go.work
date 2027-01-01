@@ -8,4 +8,6 @@ use (
 	./track-repository
 	./extractor
 	./hmi-alarm
+	./tia-program-split
+	./tia-program-merge
 )

@@ -12,6 +12,9 @@ A collection of small Go utility programs, each in its own module under a shared
 | [dotnet-runtime-extractor](./dotnet-runtime-extractor/) | Download and extract .NET runtime from official SDK archives.                           |
 | [track-repository](./track-repository/)                 | Enrich GitHub repository metadata (stars, forks, languages) via GraphQL API.            |
 | [hmi-alarm](./hmi-alarm/)                               | Convert TIA Portal DB/UDT exports and alarm-definition workbooks into WinCC alarm tables. |
+| [extractor](./extractor/)                               | Extract regex named-group matches into JSON, CSV, SQLite, or split text files.           |
+| [tia-program-split](./tia-program-split/)               | Split a combined TIA Portal source file into one file per block, optionally grouped by type. |
+| [tia-program-merge](./tia-program-merge/)               | Recursively scan directories, extract TIA blocks, order by references/type, and merge into one source file. |
 
 ## Project structure
 
